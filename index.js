@@ -232,7 +232,7 @@ async function fetchSheets() {
 fetchSheets();
 
 cron.schedule(
-  "0 0 * * *",
+  "0 0 * * 0",
   () => {
     console.log("Running scheduled task to fetch sheets data...");
     fetchSheets()
